@@ -1,8 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <title>libreoffice-calc</title>
-  <defs><linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#89b4fa"/><stop offset="1" stop-color="#74c7ec"/></linearGradient></defs>
+  <title>LibreOffice Calc</title>
+  <desc>A spreadsheet seen from the front: a pale sheet with a header row in the main color, row labels, a grid of cells, and the selected cell in the highlight, each piece with a hard shadow.</desc>
+  <defs>
+    <linearGradient id="main" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#89b4fa"/>
+      <stop offset="1" stop-color="#74c7ec"/>
+    </linearGradient>
+  </defs>
   <g transform="translate(256 256) scale(1.2) translate(-256 -256)">
-    <path d="M19,11V9H11V5H9V9H5V11H9V19H11V11H19M19,3C19.5,3 20,3.2 20.39,3.61C20.8,4 21,4.5 21,5V19C21,19.5 20.8,20 20.39,20.39C20,20.8 19.5,21 19,21H5C4.5,21 4,20.8 3.61,20.39C3.2,20 3,19.5 3,19V5C3,4.5 3.2,4 3.61,3.61C4,3.2 4.5,3 5,3H19Z" fill="#11111b" transform="translate(102 106) scale(13.5)"/>
-    <path d="M19,11V9H11V5H9V9H5V11H9V19H11V11H19M19,3C19.5,3 20,3.2 20.39,3.61C20.8,4 21,4.5 21,5V19C21,19.5 20.8,20 20.39,20.39C20,20.8 19.5,21 19,21H5C4.5,21 4,20.8 3.61,20.39C3.2,20 3,19.5 3,19V5C3,4.5 3.2,4 3.61,3.61C4,3.2 4.5,3 5,3H19Z" fill="url(#main)" transform="translate(96 88) scale(13.5)"/>
+    <!-- The sheet; one hard shadow, as Hype's slides. -->
+    <rect x="72" y="100" width="368" height="312" rx="20" fill="#11111b" transform="translate(0 8)"/>
+    <rect x="72" y="100" width="368" height="312" rx="20" fill="#cdd6f4"/>
+    <!-- The header row. -->
+    <rect x="96" y="124" width="320" height="48" rx="12" fill="url(#main)"/>
+    <rect x="188" y="141" width="64" height="14" rx="7" fill="#11111b" opacity=".35"/>
+    <rect x="312" y="141" width="48" height="14" rx="7" fill="#11111b" opacity=".35"/>
+    <!-- Row labels. -->
+    <g fill="#11111b">
+      <rect x="96" y="184" width="60" height="42" rx="10"/>
+      <rect x="96" y="238" width="60" height="42" rx="10"/>
+      <rect x="96" y="292" width="60" height="42" rx="10"/>
+      <rect x="96" y="346" width="60" height="42" rx="10"/>
+    </g>
+    <!-- Cells. -->
+    <g fill="#11111b" opacity=".3">
+      <rect x="168" y="184" width="118" height="42" rx="10"/>
+      <rect x="298" y="184" width="118" height="42" rx="10"/>
+      <rect x="298" y="238" width="118" height="42" rx="10"/>
+      <rect x="168" y="292" width="118" height="42" rx="10"/>
+      <rect x="298" y="292" width="118" height="42" rx="10"/>
+      <rect x="168" y="346" width="118" height="42" rx="10"/>
+      <rect x="298" y="346" width="118" height="42" rx="10"/>
+    </g>
+    <!-- The selected cell, raised off the sheet. -->
+    <rect x="164" y="234" width="126" height="50" rx="12" fill="#11111b" transform="translate(0 6)"/>
+    <rect x="164" y="234" width="126" height="50" rx="12" fill="#cdd6f4"/>
+    <rect x="182" y="252" width="56" height="14" rx="7" fill="#11111b" opacity=".35"/>
   </g>
 </svg>

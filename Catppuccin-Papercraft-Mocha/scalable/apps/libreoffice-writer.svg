@@ -1,8 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <title>libreoffice-writer</title>
-  <defs><linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#89b4fa"/><stop offset="1" stop-color="#74c7ec"/></linearGradient></defs>
+  <title>LibreOffice Writer</title>
+  <desc>A document seen from the front: a pale page with a heading in the main color, a picture in the highlight with text wrapped beside it, and paragraphs below, each piece with a hard shadow.</desc>
+  <defs>
+    <linearGradient id="main" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#89b4fa"/>
+      <stop offset="1" stop-color="#74c7ec"/>
+    </linearGradient>
+  </defs>
   <g transform="translate(256 256) scale(1.2) translate(-256 -256)">
-    <path d="M6,2C4.89,2 4,2.89 4,4V20A2,2 0 0,0 6,22H10V20.09L12.09,18H6V16H14.09L16.09,14H6V12H18.09L20,10.09V8L14,2H6M13,3.5L18.5,9H13V3.5M20.15,13C20,13 19.86,13.05 19.75,13.16L18.73,14.18L20.82,16.26L21.84,15.25C22.05,15.03 22.05,14.67 21.84,14.46L20.54,13.16C20.43,13.05 20.29,13 20.15,13M18.14,14.77L12,20.92V23H14.08L20.23,16.85L18.14,14.77Z" fill="#11111b" transform="translate(102 106) scale(13.5)"/>
-    <path d="M6,2C4.89,2 4,2.89 4,4V20A2,2 0 0,0 6,22H10V20.09L12.09,18H6V16H14.09L16.09,14H6V12H18.09L20,10.09V8L14,2H6M13,3.5L18.5,9H13V3.5M20.15,13C20,13 19.86,13.05 19.75,13.16L18.73,14.18L20.82,16.26L21.84,15.25C22.05,15.03 22.05,14.67 21.84,14.46L20.54,13.16C20.43,13.05 20.29,13 20.15,13M18.14,14.77L12,20.92V23H14.08L20.23,16.85L18.14,14.77Z" fill="url(#main)" transform="translate(96 88) scale(13.5)"/>
+    <!-- The page; one hard shadow, as Hype's slides. -->
+    <rect x="100" y="76" width="312" height="360" rx="20" fill="#11111b" transform="translate(0 8)"/>
+    <rect x="100" y="76" width="312" height="360" rx="20" fill="#cdd6f4"/>
+    <!-- The heading. -->
+    <rect x="132" y="110" width="156" height="26" rx="13" fill="url(#main)"/>
+    <!-- Text wrapped beside the picture, and the paragraphs below. -->
+    <g fill="#11111b">
+      <rect x="264" y="168" width="116" height="14" rx="7"/>
+      <rect x="264" y="200" width="96" height="14" rx="7" opacity=".55"/>
+      <rect x="264" y="232" width="116" height="14" rx="7" opacity=".55"/>
+      <rect x="264" y="264" width="72" height="14" rx="7" opacity=".55"/>
+      <rect x="132" y="312" width="248" height="14" rx="7"/>
+      <rect x="132" y="344" width="224" height="14" rx="7" opacity=".55"/>
+      <rect x="132" y="376" width="152" height="14" rx="7" opacity=".55"/>
+    </g>
+    <!-- The picture set into the text. -->
+    <rect x="132" y="164" width="112" height="118" rx="14" fill="#11111b" transform="translate(0 6)"/>
+    <rect x="132" y="164" width="112" height="118" rx="14" fill="#cdd6f4"/>
+    <circle cx="166" cy="198" r="13" fill="#11111b" opacity=".35"/>
+    <path d="M150 262L186 226L208 246L226 232V262Z" fill="#11111b" stroke="#11111b" stroke-width="8" stroke-linejoin="round" opacity=".35"/>
   </g>
 </svg>

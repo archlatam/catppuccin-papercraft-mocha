@@ -1,8 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <title>user-trash</title>
-  <defs><linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#89b4fa"/><stop offset="1" stop-color="#74c7ec"/></linearGradient></defs>
+  <title>Trash</title>
+  <desc>A bin seen from the front: a ribbed can in the main color under a lid with a handle in the highlight, each piece with a hard shadow.</desc>
+  <defs>
+    <linearGradient id="main" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#89b4fa"/>
+      <stop offset="1" stop-color="#74c7ec"/>
+    </linearGradient>
+  </defs>
   <g transform="translate(256 256) scale(1.2) translate(-256 -256)">
-    <path d="M9,3V4H4V6H5V19A2,2 0 0,0 7,21H17A2,2 0 0,0 19,19V6H20V4H15V3H9M9,8H11V17H9V8M13,8H15V17H13V8Z" fill="#11111b" transform="translate(102 106) scale(13.5)"/>
-    <path d="M9,3V4H4V6H5V19A2,2 0 0,0 7,21H17A2,2 0 0,0 19,19V6H20V4H15V3H9M9,8H11V17H9V8M13,8H15V17H13V8Z" fill="url(#main)" transform="translate(96 88) scale(13.5)"/>
+    <!-- The can; one hard shadow, as Hype's slides. -->
+    <path d="M120 176H392L370 408Q368 428 348 428H164Q144 428 142 408Z" fill="#11111b" transform="translate(0 8)"/>
+    <path d="M120 176H392L370 408Q368 428 348 428H164Q144 428 142 408Z" fill="url(#main)"/>
+    <path d="M200 226L208 380M256 226V380M312 226L304 380" fill="none" stroke="#11111b" stroke-width="18" stroke-linecap="round" opacity=".35"/>
+    <!-- The lid and its handle. -->
+    <path d="M206 132V108Q206 88 226 88H286Q306 88 306 108V132" fill="none" stroke="#cdd6f4" stroke-width="22"/>
+    <rect x="88" y="128" width="336" height="56" rx="20" fill="#11111b" transform="translate(0 8)"/>
+    <rect x="88" y="128" width="336" height="56" rx="20" fill="#89b4fa" stroke="#11111b" stroke-width="3"/>
   </g>
 </svg>

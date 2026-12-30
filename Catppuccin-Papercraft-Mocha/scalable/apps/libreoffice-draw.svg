@@ -1,8 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <title>libreoffice-draw</title>
-  <defs><linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#89b4fa"/><stop offset="1" stop-color="#74c7ec"/></linearGradient></defs>
+  <title>LibreOffice Draw</title>
+  <desc>A pale document page with overlapping geometric shapes in the main color, highlight, and body tone, each piece with a hard shadow.</desc>
+  <defs>
+    <linearGradient id="main" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#89b4fa"/>
+      <stop offset="1" stop-color="#74c7ec"/>
+    </linearGradient>
+  </defs>
   <g transform="translate(256 256) scale(1.2) translate(-256 -256)">
-    <path d="M2,2H8V4H16V2H22V8H20V16H22V22H16V20H8V22H2V16H4V8H2V2M16,8V6H8V8H6V16H8V18H16V16H18V8H16M4,4V6H6V4H4M18,4V6H20V4H18M4,18V20H6V18H4M18,18V20H20V18H18Z" fill="#11111b" transform="translate(102 106) scale(13.5)"/>
-    <path d="M2,2H8V4H16V2H22V8H20V16H22V22H16V20H8V22H2V16H4V8H2V2M16,8V6H8V8H6V16H8V18H16V16H18V8H16M4,4V6H6V4H4M18,4V6H20V4H18M4,18V20H6V18H4M18,18V20H20V18H18Z" fill="url(#main)" transform="translate(96 88) scale(13.5)"/>
+    <!-- The page; one hard shadow, as Hype's slides. -->
+    <rect x="100" y="76" width="312" height="360" rx="20" fill="#11111b" transform="translate(0 8)"/>
+    <rect x="100" y="76" width="312" height="360" rx="20" fill="#cdd6f4"/>
+    <!-- Rounded square behind. -->
+    <rect x="218" y="218" width="150" height="150" rx="18" fill="#11111b" transform="translate(0 7)"/>
+    <rect x="218" y="218" width="150" height="150" rx="18" fill="#89b4fa"/>
+    <!-- Circle in main color. -->
+    <circle cx="212" cy="198" r="76" fill="#11111b" transform="translate(0 7)"/>
+    <circle cx="212" cy="198" r="76" fill="url(#main)"/>
+    <!-- Triangle in highlight. -->
+    <path d="M236 226L330 378H142Z" fill="#11111b" stroke="#11111b" stroke-width="18" stroke-linejoin="round" transform="translate(0 7)"/>
+    <path d="M236 226L330 378H142Z" fill="#cdd6f4" stroke="#cdd6f4" stroke-width="18" stroke-linejoin="round"/>
   </g>
 </svg>

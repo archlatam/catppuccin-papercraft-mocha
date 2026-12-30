@@ -1,8 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <title>libreoffice-base</title>
-  <defs><linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#89b4fa"/><stop offset="1" stop-color="#74c7ec"/></linearGradient></defs>
+  <title>LibreOffice Base</title>
+  <desc>A pale document page with a stacked database cylinder in the main color and a top cap in the highlight, each piece with a hard shadow.</desc>
+  <defs>
+    <linearGradient id="main" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#89b4fa"/>
+      <stop offset="1" stop-color="#74c7ec"/>
+    </linearGradient>
+  </defs>
   <g transform="translate(256 256) scale(1.2) translate(-256 -256)">
-    <path d="M12,3C7.58,3 4,4.79 4,7C4,9.21 7.58,11 12,11C16.42,11 20,9.21 20,7C20,4.79 16.42,3 12,3M4,9V12C4,14.21 7.58,16 12,16C16.42,16 20,14.21 20,12V9C20,11.21 16.42,13 12,13C7.58,13 4,11.21 4,9M4,14V17C4,19.21 7.58,21 12,21C16.42,21 20,19.21 20,17V14C20,16.21 16.42,18 12,18C7.58,18 4,16.21 4,14Z" fill="#11111b" transform="translate(102 106) scale(13.5)"/>
-    <path d="M12,3C7.58,3 4,4.79 4,7C4,9.21 7.58,11 12,11C16.42,11 20,9.21 20,7C20,4.79 16.42,3 12,3M4,9V12C4,14.21 7.58,16 12,16C16.42,16 20,14.21 20,12V9C20,11.21 16.42,13 12,13C7.58,13 4,11.21 4,9M4,14V17C4,19.21 7.58,21 12,21C16.42,21 20,19.21 20,17V14C20,16.21 16.42,18 12,18C7.58,18 4,16.21 4,14Z" fill="url(#main)" transform="translate(96 88) scale(13.5)"/>
+    <!-- The page; one hard shadow, as Hype's slides. -->
+    <rect x="100" y="76" width="312" height="360" rx="20" fill="#11111b" transform="translate(0 8)"/>
+    <rect x="100" y="76" width="312" height="360" rx="20" fill="#cdd6f4"/>
+    <!-- Database cylinder; one hard shadow. -->
+    <path d="M150 162A106 38 0 0 1 362 162V346A106 38 0 0 1 150 346Z" fill="#11111b" transform="translate(0 8)"/>
+    <path d="M150 162A106 38 0 0 1 362 162V346A106 38 0 0 1 150 346Z" fill="url(#main)"/>
+    <!-- Divider grooves between rows. -->
+    <path d="M150 226A106 38 0 0 0 362 226" fill="none" stroke="#cdd6f4" stroke-width="14"/>
+    <path d="M150 288A106 38 0 0 0 362 288" fill="none" stroke="#cdd6f4" stroke-width="14"/>
+    <!-- Top cap in highlight. -->
+    <ellipse cx="256" cy="162" rx="106" ry="38" fill="#cdd6f4"/>
   </g>
 </svg>
